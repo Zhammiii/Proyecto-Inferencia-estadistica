@@ -1,0 +1,101 @@
+nombre,genero,horas_sueno,actividad_fisica_semana,alimentacion,nivel_estres,bienestar
+Diego,Masculino,9,6,Saludable,Alto,Medio
+Ana,Femenino,4,6,Poco saludable,Medio,Bajo
+Isidora,Masculino,10,1,Saludable,Alto,Alto
+Juan,Masculino,7,6,Saludable,Alto,Alto
+Matías,Femenino,6,2,Saludable,Alto,Bajo
+Matías,Femenino,8,3,Saludable,Bajo,Bajo
+Florencia,Masculino,7,4,Poco saludable,Medio,Alto
+Paula,Masculino,4,2,Saludable,Bajo,Bajo
+Valentina,Femenino,8,3,Poco saludable,Bajo,Medio
+Diego,Femenino,8,1,Poco saludable,Alto,Bajo
+Florencia,Femenino,6,5,Saludable,Medio,Bajo
+Sebastián,Femenino,5,0,Poco saludable,Medio,Bajo
+Florencia,Femenino,10,5,Saludable,Medio,Alto
+Juan,Femenino,6,6,Saludable,Alto,Alto
+Antonia,Masculino,5,6,Saludable,Bajo,Bajo
+Antonia,Masculino,6,7,Poco saludable,Medio,Medio
+Antonia,Femenino,9,7,Saludable,Alto,Bajo
+Felipe,Masculino,9,4,Saludable,Medio,Alto
+Javier,Femenino,9,3,Saludable,Alto,Alto
+Lucas,Femenino,9,6,Poco saludable,Medio,Alto
+Diego,Masculino,9,3,Poco saludable,Alto,Medio
+Florencia,Femenino,6,0,Saludable,Alto,Medio
+Valentina,Femenino,6,4,Saludable,Medio,Medio
+Diego,Femenino,8,2,Poco saludable,Bajo,Alto
+Lucas,Femenino,10,5,Saludable,Medio,Alto
+Sebastián,Femenino,5,5,Saludable,Alto,Bajo
+Daniela,Masculino,7,4,Poco saludable,Medio,Alto
+Pedro,Masculino,9,6,Saludable,Medio,Medio
+Matías,Femenino,10,2,Saludable,Medio,Bajo
+Javier,Femenino,9,2,Saludable,Medio,Alto
+Diego,Femenino,9,2,Saludable,Bajo,Bajo
+Lucas,Masculino,10,7,Poco saludable,Alto,Alto
+Paula,Femenino,6,1,Poco saludable,Alto,Alto
+Matías,Femenino,7,3,Saludable,Alto,Bajo
+Juan,Femenino,6,4,Poco saludable,Alto,Bajo
+Antonia,Femenino,10,3,Saludable,Bajo,Medio
+Lucas,Masculino,10,4,Poco saludable,Alto,Medio
+Matías,Masculino,5,2,Saludable,Medio,Alto
+Pedro,Masculino,5,0,Poco saludable,Medio,Medio
+Paula,Masculino,4,1,Saludable,Alto,Medio
+Sofía,Femenino,5,1,Poco saludable,Alto,Alto
+Florencia,Masculino,8,1,Saludable,Alto,Bajo
+Juan,Masculino,10,1,Poco saludable,Medio,Bajo
+Juan,Femenino,8,6,Saludable,Medio,Bajo
+Matías,Femenino,5,1,Poco saludable,Bajo,Alto
+Andrés,Masculino,7,6,Poco saludable,Bajo,Medio
+Matías,Femenino,4,4,Saludable,Bajo,Alto
+Sebastián,Femenino,4,7,Poco saludable,Bajo,Alto
+Paula,Masculino,8,6,Poco saludable,Bajo,Bajo
+Isidora,Femenino,7,2,Saludable,Medio,Bajo
+Ana,Femenino,6,2,Poco saludable,Bajo,Medio
+Florencia,Masculino,8,6,Poco saludable,Alto,Medio
+Sebastián,Masculino,9,3,Poco saludable,Bajo,Alto
+Antonia,Masculino,5,3,Saludable,Bajo,Bajo
+Sofía,Masculino,5,7,Poco saludable,Bajo,Alto
+Sofía,Masculino,6,4,Poco saludable,Alto,Bajo
+Florencia,Femenino,10,2,Saludable,Alto,Bajo
+Javier,Femenino,6,7,Poco saludable,Alto,Bajo
+Andrés,Femenino,10,4,Saludable,Bajo,Alto
+Florencia,Femenino,9,2,Poco saludable,Medio,Alto
+Andrés,Masculino,5,4,Poco saludable,Bajo,Bajo
+Juan,Femenino,9,0,Saludable,Medio,Bajo
+Felipe,Masculino,8,7,Saludable,Alto,Medio
+Camila,Masculino,4,6,Poco saludable,Bajo,Alto
+Diego,Masculino,9,0,Saludable,Bajo,Alto
+Pedro,Masculino,7,3,Saludable,Alto,Bajo
+Lucas,Masculino,8,2,Poco saludable,Bajo,Medio
+Martina,Femenino,6,1,Saludable,Medio,Bajo
+Sofía,Masculino,7,1,Poco saludable,Alto,Medio
+Florencia,Femenino,9,1,Poco saludable,Alto,Medio
+Isidora,Masculino,7,2,Saludable,Alto,Bajo
+Pedro,Masculino,6,6,Poco saludable,Bajo,Bajo
+Pedro,Masculino,9,2,Saludable,Medio,Alto
+Javier,Masculino,8,3,Saludable,Alto,Alto
+Paula,Masculino,9,1,Saludable,Bajo,Bajo
+Diego,Femenino,7,4,Poco saludable,Medio,Alto
+Diego,Masculino,8,1,Saludable,Medio,Alto
+Ana,Femenino,4,7,Poco saludable,Medio,Medio
+Isidora,Femenino,8,4,Saludable,Alto,Medio
+Tomás,Femenino,10,5,Saludable,Alto,Medio
+Camila,Femenino,5,2,Poco saludable,Medio,Medio
+Paula,Masculino,9,1,Saludable,Bajo,Bajo
+Martina,Femenino,7,0,Saludable,Bajo,Bajo
+Diego,Femenino,9,0,Saludable,Bajo,Alto
+Pedro,Femenino,9,1,Poco saludable,Medio,Bajo
+Paula,Masculino,5,5,Poco saludable,Bajo,Alto
+Tomás,Masculino,5,6,Poco saludable,Bajo,Bajo
+Sofía,Masculino,6,7,Poco saludable,Bajo,Alto
+Matías,Femenino,5,6,Saludable,Medio,Bajo
+Isidora,Masculino,4,6,Saludable,Medio,Medio
+Valentina,Femenino,9,0,Poco saludable,Alto,Bajo
+Paula,Masculino,10,6,Poco saludable,Alto,Alto
+Matías,Femenino,10,2,Poco saludable,Bajo,Medio
+Isidora,Femenino,5,0,Poco saludable,Alto,Bajo
+Paula,Femenino,10,5,Poco saludable,Medio,Bajo
+Matías,Femenino,10,2,Poco saludable,Alto,Medio
+Florencia,Masculino,6,5,Poco saludable,Bajo,Bajo
+Javier,Masculino,10,4,Poco saludable,Bajo,Bajo
+Felipe,Masculino,6,0,Poco saludable,Bajo,Medio
+Valentina,Masculino,7,4,Saludable,Alto,Bajo
